@@ -14,3 +14,4 @@ jobs:
     uses: theoryzhenkov/.github/.github/workflows/deploy-docker.yml@main
     with:
       app_name: cue
+    secrets: inherit
