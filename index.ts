@@ -93,9 +93,9 @@ Bun.serve({
     if (await file.exists()) return new Response(file);
     return new Response("Not Found", { status: 404 });
   },
-  development: {
-    hmr: true,
-  },
+  // Bun's development server rejects any Host but localhost, so the
+  // container (NODE_ENV=production) must not use it.
+  development: process.env.NODE_ENV !== "production" && { hmr: true },
 });
 
 // Initialize browser pool in background (don't block server startup)
