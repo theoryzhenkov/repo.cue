@@ -16,7 +16,7 @@ build: install
     bun run build
 
 docker-build:
-    docker build -t cue .
+    docker build $(docker-args) -t cue .
 
 # Everything CI runs
 check: build
