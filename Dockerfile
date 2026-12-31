@@ -1,5 +1,6 @@
 # Base image with Bun + Chromium dependencies for Puppeteer
-FROM oven/bun:1-debian AS base
+ARG BUN_VERSION
+FROM oven/bun:${BUN_VERSION}-debian AS base
 
 # Install Chromium and dependencies for Puppeteer
 RUN apt-get update && apt-get install -y \

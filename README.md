@@ -44,7 +44,7 @@ Returns a PNG image. All parameters are optional with sensible defaults.
 ## Docker
 
 ```bash
-docker build -t cue .
+docker build $(docker-args) -t cue .
 docker run -p 3000:3000 cue
 ```
 
